@@ -1,0 +1,1 @@
+/Users/alexandermills/codes/hacker-house-medellin/hhm-monorepo/target/debug/hhm-control-plane: /Users/alexandermills/codes/hacker-house-medellin/hhm-monorepo/apps/control-plane/src/main.rs /Users/alexandermills/codes/hacker-house-medellin/hhm-monorepo/packages/catalog/src/lib.rs
